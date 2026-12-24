@@ -87,7 +87,7 @@ fun_fact: Off the keyboard, I'm probably playing Hollow Knight or FC 26.
 
   - **Python & SQL Learning Tracks** — *Dicoding Indonesia*
   - **Data Science & SQL Tracks** — *DQLab*
-  - *(Tinggal tambahkan link kredensial atau gambar sertifikat di folder `certificates/`)*
+  - *./gdg-stack-2026.pdf*
 
 </details>
 
