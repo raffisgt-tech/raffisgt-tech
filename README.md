@@ -117,10 +117,6 @@ fun_fact: Off the keyboard, I'm probably playing Hollow Knight or FC 26.
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=raffisgt-tech&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
 </p>
 
-<p>
-  <img src="https://github-profile-trophy.vercel.app/?username=raffisgt-tech&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
-</p>
-
 </div>
 
 ---
