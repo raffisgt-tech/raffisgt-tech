@@ -82,12 +82,12 @@ fun_fact: Off the keyboard, I'm probably playing Hollow Knight or FC 26.
 * 💻 **Member** · *UMN Programming Club (UMNPC)*
 
 <details>
-  <summary><b>📜 Certifications & Courses (Click to expand)</b></summary>
-  <br>
+<summary><b>📜 Certifications & Courses (Click to expand)</b></summary>
+<br>
 
-  - **Python & SQL Learning Tracks** — *Dicoding Indonesia*
-  - **Data Science & SQL Tracks** — *DQLab*
-  - *./gdg-stack-2026.pdf*
+- **Semifinalist — STACK 2026 Hackathon** — *GDGoC ITB* | [Lihat Sertifikat (PDF)](./gdg-stack-2026.pdf)
+- **Python & SQL Learning Tracks** — *Dicoding Indonesia*
+- **Data Science & SQL Tracks** — *DQLab*
 
 </details>
 
