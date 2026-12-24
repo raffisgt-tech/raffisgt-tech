@@ -1,133 +1,59 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Raffi%20Sigit%20Hartanto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Informatics%20Student%20%40%20UMN%20%7C%20Web%20Dev%20and%20Data%20Enthusiast&descSize=16&descAlignY=58" width="100%" alt="Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Raffi%20Sigit%20Hartanto&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Informatics%20Student%20%40%20UMN&descSize=16&descAlignY=58" width="100%" alt="Raffi Sigit Hartanto" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Aspiring+Web+Developer+%7C+Data+Analyst+%7C+Data+Scientist;Exploring+Full-Stack+Web%2C+Databases+%26+AI;Always+learning%2C+building%2C+and+shipping+code+%F0%9F%9A%80" alt="Typing SVG" />
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=raffisgt-tech&color=blueviolet&style=flat-square&label=PROFILE+VIEWS" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/raffisgt-tech?label=Followers&style=flat-square&color=58A6FF" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/raffisgt-tech?label=Stars&style=flat-square&color=F7DF1E" alt="Stars" />
-  <img src="https://img.shields.io/badge/Focus-Web%20%26%20Data-238636?style=flat-square" alt="Focus" />
-</p>
-
-```text
-+-------------------------------------------------------------------+
-|   /\_/\                                                           |
-|  ( o.o )    "Programming isn't about what you know,               |
-|   > ^ <      it's about what you can figure out."                 |
-|                                                                   |
-|   while ( !(succeed = try()) ) { learn(); debug(); repeat(); }    |
-+-------------------------------------------------------------------+
-```
+**Aspiring Web Developer & Data Enthusiast**
 
 </div>
-
----
 
 ### 👨‍💻 About Me
 
-```yaml
-name: Raffi Sigit Hartanto
-education: B.Sc. in Informatics @ Universitas Multimedia Nusantara (Batch 2025)
-location: Tangerang, Indonesia
-focus:
-  - Web Development (Frontend & Backend)
-  - Data Analysis & Data Science
-  - Algorithms, Databases & Software Engineering
-currently_learning: React, MongoDB, Statistical Modeling, and AI Fundamentals
-fun_fact: Off the keyboard, I'm probably playing Hollow Knight or FC 26.
-```
+- 🎓 Informatics student at Universitas Multimedia Nusantara (Batch 2025)
+- 📍 Tangerang, Indonesia
+- 🌱 Currently learning React, MongoDB, Statistical Modeling, and AI Fundamentals
+- 🎮 Off the keyboard: Hollow Knight or FC 26
 
----
+### 🚀 Featured Projects
+
+**[eTani](https://github.com/raffisgt-tech/eTani)** · Team Sigiters, built for the GDG hackathon · *Backend Developer*<br>
+A responsive web platform for farmers: crowdsourced price dashboard, buyer matching, fair price calculator, and news & policy feed.<br>
+`React` `Tailwind CSS` `SQL`
+
+**TuGuTuGu**
+A surplus food marketplace where shops sell unsold food near closing time at around 50% off. Buyers pick up their orders at the store.
 
 ### 🛠️ Tech Stack
 
-#### Languages
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="42" height="42" alt="C" title="C" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="42" height="42" alt="C++" title="C++" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript" title="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/r/r-original.svg" width="42" height="42" alt="R" title="R" />
-</p>
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=c,cpp,js,r" alt="C, C++, JavaScript, R" />
 
-#### Web Development
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5" title="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="42" height="42" alt="CSS3" title="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="42" height="42" alt="React" title="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="42" height="42" alt="Vite" title="Vite" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS" title="Tailwind CSS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="42" height="42" alt="Bootstrap" title="Bootstrap" />
-</p>
+**Web**<br>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,bootstrap" alt="HTML, CSS, React, Vite, Tailwind CSS, Bootstrap" />
 
-#### Databases & Tools
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="48" height="48" alt="MySQL" title="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="42" height="42" alt="MongoDB" title="MongoDB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" height="42" alt="Git" title="Git" />
-  <img src="https://skillicons.dev/icons?i=github" width="42" height="42" alt="GitHub" title="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="42" height="42" alt="VS Code" title="VS Code" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg" width="42" height="42" alt="RStudio" title="RStudio" />
-</p>
-
----
+**Databases & Tools**<br>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode" alt="MySQL, MongoDB, Git, GitHub, VS Code" />
 
 ### 🏆 Achievements & Experience
 
-* 🥉 **Semifinalist — STACK 2026 Hackathon** · *Team Sigiters (GDGoC ITB)*
-* 🎓 **Facilitator — Google Skills Arcade 2026** · *in collaboration with Dicoding Indonesia*
-* 🛡️ **Committee Member (Sentinel Security Division)** · *MAXIMA 2026 @ Universitas Multimedia Nusantara*
-* 🤝 **Digital Literacy Speaker** · *"Kontrak Sosial Digital" Community Outreach at SMAN 32 Kabupaten Tangerang & Desa Curug Wetan (2026)*
-* 💻 **Member** · *UMN Programming Club (UMNPC)*
+- 🥉 **Semifinalist, STACK 2026 Hackathon** (GDGoC ITB), Team Sigiters · [Certificate](./gdg-stack-2026.pdf)
+- 🎓 **Facilitator, Google Skills Arcade 2026**, in collaboration with Dicoding Indonesia
+- 🛡️ **Committee Member (Sentinel Security Division)**, MAXIMA 2026 at UMN
+- 🤝 **Digital Literacy Speaker**, "Kontrak Sosial Digital" outreach at SMAN 32 Kabupaten Tangerang & Desa Curug Wetan (2026)
+- 💻 **Member**, UMN Programming Club (UMNPC)
 
-<details>
-<summary><b>📜 Certifications & Courses (Click to expand)</b></summary>
-<br>
+### 📜 Courses
 
-- **Semifinalist — STACK 2026 Hackathon** — *GDGoC ITB* | [Lihat Sertifikat (PDF)](./gdg-stack-2026.pdf)
-- **Python & SQL Learning Tracks** — *Dicoding Indonesia*
-- **Data Science & SQL Tracks** — *DQLab*
+- Python & SQL Learning Tracks, Dicoding Indonesia
+- Data Science & SQL Tracks, DQLab
 
-</details>
-
----
-
-### 📊 GitHub Analytics
+### 📊 GitHub Stats
 
 <div align="center">
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=raffisgt-tech&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=raffisgt-tech&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=raffisgt-tech&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p>
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=raffisgt-tech&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
-</p>
-
+  <img src="https://streak-stats.demolab.com?user=raffisgt-tech&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 </div>
-
----
-
-### 😂 Random Dev Joke
-
-<div align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Jokes Card" />
-</div>
-
----
 
 ### 📬 Connect With Me
 
-<div align="center">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=raffi.sigit@student.umn.ac.id" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/raffisgt-tech" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/raffisigithartanto" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=100&section=footer" width="100%" />
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raffi.sigit@student.umn.ac.id)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raffisigithartanto)
