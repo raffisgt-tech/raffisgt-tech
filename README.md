@@ -19,8 +19,7 @@
 A responsive web platform for farmers: crowdsourced price dashboard, buyer matching, fair price calculator, and news & policy feed.<br>
 `React` `Tailwind CSS` `SQL`
 
-**TuGuTuGu**
-A surplus food marketplace where shops sell unsold food near closing time at around 50% off. Buyers pick up their orders at the store.
+**[TuGuTuGu](https://github.com/s0nataaa/TuGuTuGu)** · Team project · *Backend Developer*<br>
 
 ### 🛠️ Tech Stack
 
