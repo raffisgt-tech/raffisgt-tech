@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Raffi%20Sigit%20Hartanto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Informatics%20Student%20@%20UMN%20|%20Web%20Dev%20%26%20Data%20Enthusiast&descSize=16&descAlignY=58" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=180&section=header&text=Raffi%20Sigit%20Hartanto&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Informatics%20Student%20%40%20UMN%20%7C%20Web%20Dev%20and%20Data%20Enthusiast&descSize=16&descAlignY=58" width="100%" alt="Header Banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Aspiring+Web+Developer+%7C+Data+Analyst+%7C+Data+Scientist;Exploring+Full-Stack+Web%2C+Databases+%26+AI;Always+learning%2C+building%2C+and+shipping+code+%F0%9F%9A%80" alt="Typing SVG" />
 
