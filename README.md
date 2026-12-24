@@ -114,7 +114,7 @@ fun_fact: Off the keyboard, I'm probably playing Hollow Knight or FC 26.
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=raffisgt-tech&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=raffisgt-tech&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
 </p>
 
 <p>
